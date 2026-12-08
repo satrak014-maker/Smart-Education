@@ -1,0 +1,6 @@
+{
+  "name": "Smart Education",
+  "description": "Bilingual Bengali and English education app for Classes 1-12 (WBBSE & CBSE), NEET and JEE preparation with online MCQs, PYQs, mock tests, notes, video classes, and leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
